@@ -1,3 +1,4 @@
+```
 Genesis
 => Signature (Blockroot)
 => Blockroot
@@ -152,3 +153,4 @@ DELTA:
 REQ_METADATA: <arbitrary IPFS hash>
   REQ_SIGNATURE: <SIGNATURE OF ABOVE W/ ECDSA KEY>
     AUTH_SIGNATURE: <SIGNATURE OF A CURRENT AUTHORITATIVE KEY>
+```
